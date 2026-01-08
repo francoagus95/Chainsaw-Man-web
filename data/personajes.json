@@ -1,0 +1,107 @@
+[
+  {
+    "nombre": "Denji",
+    "introduccion": "Un joven endeudado que se convierte en el híbrido del Demonio Motosierra tras fusionarse con Pochita.",
+    "poderes": "Contrato con el Demonio Motosierra (Pochita)",
+    "primera_aparicion": 1,
+    "popularidad": 10
+  },
+  {
+    "nombre": "Pochita",
+    "introduccion": "Un demonio con forma de perro-motosierra que salva la vida de Denji.",
+    "poderes": "Encarnación del Demonio Motosierra",
+    "primera_aparicion": 1,
+    "popularidad": 9
+  },
+  {
+    "nombre": "Makima",
+    "introduccion": "Miembro de alto rango de Seguridad Pública con un aura misteriosa y manipuladora.",
+    "poderes": "Contrato con el Demonio del Control",
+    "primera_aparicion": 1,
+    "popularidad": 10
+  },
+  {
+    "nombre": "Aki Hayakawa",
+    "introduccion": "Cazador de demonios serio y disciplinado que busca vengarse del Demonio Pistola.",
+    "poderes": "Contratos con los demonios Zorro, Maldición y Futuro",
+    "primera_aparicion": 2,
+    "popularidad": 9
+  },
+  {
+    "nombre": "Power",
+    "introduccion": "Una demonio de sangre con personalidad caótica que trabaja como cazadora.",
+    "poderes": "Control de la sangre (Demonio de la Sangre)",
+    "primera_aparicion": 4,
+    "popularidad": 10
+  },
+  {
+    "nombre": "Himeno",
+    "introduccion": "Cazadora de demonios veterana y compañera de Aki.",
+    "poderes": "Contrato con el Demonio Fantasma",
+    "primera_aparicion": 5,
+    "popularidad": 7
+  },
+  {
+    "nombre": "Kishibe",
+    "introduccion": "El cazador de demonios más experimentado y letal de Seguridad Pública.",
+    "poderes": "Contratos con múltiples demonios no revelados",
+    "primera_aparicion": 29,
+    "popularidad": 8
+  },
+  {
+    "nombre": "Katana Man",
+    "introduccion": "Híbrido humano-demonio que busca vengarse de Denji.",
+    "poderes": "Contrato con el Demonio Katana",
+    "primera_aparicion": 23,
+    "popularidad": 7
+  },
+  {
+    "nombre": "Reze",
+    "introduccion": "Una chica aparentemente amable que oculta ser una asesina letal.",
+    "poderes": "Contrato con el Demonio Bomba",
+    "primera_aparicion": 40,
+    "popularidad": 9
+  },
+  {
+    "nombre": "Quanxi",
+    "introduccion": "La cazadora de demonios más fuerte del mundo, conocida como la Primera Cazadora.",
+    "poderes": "Híbrida del Demonio Ballesta",
+    "primera_aparicion": 54,
+    "popularidad": 8
+  },
+  {
+    "nombre": "Angel Devil",
+    "introduccion": "Un demonio con apariencia angelical que drena la vida humana al contacto.",
+    "poderes": "Manipulación de la esperanza de vida humana",
+    "primera_aparicion": 11,
+    "popularidad": 8
+  },
+  {
+    "nombre": "Asa Mitaka",
+    "introduccion": "Estudiante introvertida que se convierte en huésped del Demonio de la Guerra.",
+    "poderes": "Contrato con el Demonio de la Guerra (Yoru)",
+    "primera_aparicion": 98,
+    "popularidad": 8
+  },
+  {
+    "nombre": "Yoru",
+    "introduccion": "El Demonio de la Guerra que comparte cuerpo con Asa Mitaka.",
+    "poderes": "Creación de armas a partir de posesiones",
+    "primera_aparicion": 98,
+    "popularidad": 7
+  },
+  {
+    "nombre": "Fami",
+    "introduccion": "Una de las Cuatro Jinetes del Apocalipsis, asociada al hambre.",
+    "poderes": "Control del hambre y manipulación indirecta",
+    "primera_aparicion": 113,
+    "popularidad": 7
+  },
+  {
+    "nombre": "Nayuta",
+    "introduccion": "La reencarnación del Demonio del Control, criada por Denji.",
+    "poderes": "Habilidades del Demonio del Control",
+    "primera_aparicion": 97,
+    "popularidad": 8
+  }
+]

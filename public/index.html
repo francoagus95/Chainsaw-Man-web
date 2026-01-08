@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Chainsaw Man - Personajes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Personajes de Chainsaw Man</h1>
+
+  <section id="formulario">
+    <h2>Añadir / Editar personaje</h2>
+    <form id="personajeForm">
+      <input type="hidden" id="id">
+
+      <input type="text" id="nombre" placeholder="Nombre" required>
+      <textarea id="introduccion" placeholder="Introducción" required></textarea>
+      <input type="text" id="poderes" placeholder="Poderes / Contratos" required>
+      <input type="number" id="primera_aparicion" placeholder="Primera aparición" required>
+      <input type="number" id="popularidad" placeholder="Popularidad (1-10)" required>
+
+      <button type="submit">Guardar</button>
+      <button type="button" onclick="resetForm()">Cancelar</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Listado de personajes</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Poderes</th>
+          <th>Primera aparición</th>
+          <th>Popularidad</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tablaPersonajes"></tbody>
+    </table>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

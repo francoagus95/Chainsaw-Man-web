@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Detalle del personaje</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<div id="detalle"></div>
+
+<script>
+const id = window.location.pathname.split('/').pop();
+
+fetch('/api/personajes/' + id)
+  .then(res => res.json())
+  .then(p => {
+    document.getElementById('detalle').innerHTML = `
+      <h2>${p.nombre}</h2>
+      <p>${p.introduccion}</p>
+      <p><strong>Contratos con demonios:</strong> ${p.contratos.join(', ')}</p>
+      <p><strong>Primera aparición:</strong> Manga #${p.primeraAparicion}</p>
+      <p><strong>Popularidad:</strong> ${p.popularidad}/10</p>
+      <a href="/">← Volver</a>
+    `;
+  });
+</script>
+
+</body>
+</html>

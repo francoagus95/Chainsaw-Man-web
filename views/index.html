@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Chainsaw Man - Personajes</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<h1>Personajes de Chainsaw Man</h1>
+
+<ul id="listaPersonajes"></ul>
+
+<script>
+fetch('/api/personajes')
+  .then(res => res.json())
+  .then(personajes => {
+    const lista = document.getElementById('listaPersonajes');
+    personajes.forEach(p => {
+      const li = document.createElement('li');
+      li.innerHTML = `<a href="/personaje/${p._id}">${p.nombre}</a>`;
+      lista.appendChild(li);
+    });
+  });
+</script>
+
+</body>
+</html>
